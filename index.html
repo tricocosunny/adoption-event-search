@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>保護犬・保護猫譲渡会検索</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script src="script.js"></script>
+<body>
+
+    <h1>保護犬・保護猫譲渡会検索</h1>
+
+    <p>全国の譲渡会を検索できます</p>
+<form>
+    <label for="prefecture">都道府県</label>
+    <select id="prefecture">
+        <option>東京都</option>
+        <option>神奈川県</option>
+        <option>千葉県</option>
+        <option>大阪府</option>
+    </select>
+
+    <br><br>
+
+    <label for="animal">動物種別</label>
+    <select id="animal">
+        <option>犬</option>
+        <option>猫</option>
+        <option>両方</option>
+    </select>
+
+    <br><br>
+
+    <label for="date">開催日</label>
+    <input type="date" id="date">
+
+    <br><br>
+    <button type="button" onclick="searchEvents()">検索する</button>
+</form>
+</body>
+</html>
