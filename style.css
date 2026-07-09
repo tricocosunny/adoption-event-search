@@ -35,13 +35,16 @@ label {
 }
 
 select,
-input {
+input,
+textarea {
     width: 100%;
     padding: 12px;
     margin: 8px 0 18px;
     border: 1px solid #ccc;
     border-radius: 8px;
     font-size: 16px;
+    box-sizing: border-box;
+    font-family: inherit;
 }
 
 button,

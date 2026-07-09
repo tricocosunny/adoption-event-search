@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>譲渡会を登録する</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>譲渡会を登録する</h1>
+
+    <form id="registerForm">
+        <label for="password">パスワード</label>
+        <input type="password" id="password" placeholder="パスワードを入力">
+
+        <label for="name">イベント名</label>
+        <input type="text" id="name" placeholder="例：東京わんにゃん譲渡会">
+
+        <label for="prefecture">都道府県</label>
+        <select id="prefecture">
+            <option>東京都</option>
+            <option>神奈川県</option>
+            <option>千葉県</option>
+            <option>埼玉県</option>
+            <option>茨城県</option>
+            <option>栃木県</option>
+            <option>群馬県</option>
+        </select>
+
+        <label for="animal">動物種別</label>
+        <select id="animal">
+            <option>犬</option>
+            <option>猫</option>
+            <option>両方</option>
+        </select>
+
+        <label for="date">開催日</label>
+        <input type="date" id="date">
+
+        <label for="location">開催場所</label>
+        <input type="text" id="location" placeholder="例：豊洲公園">
+
+        <label for="organizer">主催団体</label>
+        <input type="text" id="organizer" placeholder="例：〇〇保護団体">
+
+        <label for="description">イベント詳細</label>
+        <textarea id="description" rows="4" placeholder="例：保護犬・保護猫との面会会です。譲渡希望者向け相談会も実施します。"></textarea>
+
+        <br>
+        <button type="button" onclick="registerEvent()">登録する</button>
+    </form>
+
+    <p id="message"></p>
+
+    <a href="index.html">検索画面へ戻る</a>
+
+    <script src="script.js"></script>
+</body>
+</html>
