@@ -167,6 +167,8 @@ adoption-event-search/
 | location    | String | 必須 | 開催場所            |
 | organizer   | String | 任意 | 主催団体            |
 | description | String | 任意 | イベント詳細          |
+| startTime   | String | 任意 | 開始時間（HH:MM）     |
+| endTime     | String | 任意 | 終了時間（HH:MM）     |
 
 #### 処理内容
 
@@ -206,6 +208,8 @@ APIエンドポイントのURLを直接呼び出すこと自体は制限され�
 | location    | String            | 開催場所                   |
 | organizer   | String            | 主催団体（任意）               |
 | description | String            | イベント詳細（任意）             |
+| startTime   | String            | 開始時間（HH:MM）（任意）        |
+| endTime     | String            | 終了時間（HH:MM）（任意）        |
 
 v1時点ではデータ件数が少ないため、検索処理でDynamoDB `Scan`を利用しています。
 

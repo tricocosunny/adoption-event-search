@@ -23,7 +23,7 @@ export const handler = async (event) => {
   // POST: イベント登録
   if (method === "POST") {
     const body = JSON.parse(event.body || "{}");
-    const { password, name, prefecture, animal, date, location, organizer, description } = body;
+    const { password, name, prefecture, animal, date, location, organizer, description, startTime, endTime } = body;
 
     if (password !== PASSWORD) {
       return {
@@ -44,7 +44,7 @@ export const handler = async (event) => {
     const id = Date.now();
     const command = new PutItemCommand({
       TableName: "adoption-events",
-      Item: marshall({ id, name, prefecture, animal, date, location, organizer, description })
+      Item: marshall({ id, name, prefecture, animal, date, startTime, endTime, location, organizer, description })
     });
     await client.send(command);
 

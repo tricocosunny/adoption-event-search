@@ -117,7 +117,7 @@ async function displayEventDetail() {
         <h1>${event.name}</h1>
 
         <h2>開催日時</h2>
-        <p>${event.date} 10:00〜16:00</p>
+        <p>${event.date}${event.startTime ? ' ' + event.startTime : ''}${event.endTime ? '〜' + event.endTime : ''}</p>
 
         <h2>場所</h2>
         <p>${event.location}</p>
@@ -144,6 +144,8 @@ async function registerEvent() {
     const location = document.getElementById("location").value;
     const organizer = document.getElementById("organizer").value;
     const description = document.getElementById("description").value;
+    const startTime = document.getElementById("startTime").value;
+    const endTime = document.getElementById("endTime").value;
     const message = document.getElementById("message");
 
     if (!password || !name || !date || !location) {
@@ -155,7 +157,7 @@ async function registerEvent() {
     const response = await fetch(API_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ password, name, prefecture, animal, date, location, organizer, description })
+        body: JSON.stringify({ password, name, prefecture, animal, date, startTime, endTime, location, organizer, description })
     });
 
     const result = await response.json();
